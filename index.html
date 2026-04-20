@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="bg"></canvas>
+    <nav>
+        <div class="logo"> MY PORTFOLIO</div>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="hero">
+            <h1><span class="highlight"></span> Sawan Singh Mourya </h1>
+            <a href="#projects" class="btn">View My Work</a>
+        </section>
+
+        <section id="about">
+            <h2>About <span class="highlight">Me</span></h2>
+            <div class="glass-card">
+                <p>Hello! I am Sawan Singh Mourya From Indore I am B.Tech Computer Science student at Acropolis Institute of Technology and Research Indore with a strong interest in software development and problem-solving. I enjoy building projects that combine logic and creativity, especially in web development and programming. I am continuously learning technologies like Java,  HTML, CSS, and JavaScript to improve my skills and become a better developer.</p>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>My <span class="highlight">Skills</span></h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Frontend</h3>
+                    <p>HTML, CSS, JavaScript, React.js</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Backend</h3>
+                    <p>Node.js, java, SQL</p>
+                </div>
+                
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Featured <span class="highlight">Projects</span></h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-img placeholder"></div>
+                    <div class="project-info">
+                        <h3>Project One </h3>
+                        <p>Built a web-based Online Flight Booking System that streamlines the process of searching and booking flights. The project includes features such as user registration, flight filtering, booking confirmation, and database integration, focusing on performance, usability, and scalability.</p>
+                        <a href="#" class="btn-small">View Project</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img placeholder"></div>
+                    <div class="project-info">
+                        <h3>Project Two</h3>
+                        <p>Developed Sukh Stay, a room rental application that allows users to search, view, and book rooms easily. The platform provides a smooth interface for both renters and property owners.</p>
+                        <a href="#" class="btn-small">View Project</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Get in <span class="highlight">Touch</span></h2>
+            <div class="glass-card contact-card">
+                <p>Interested in collaborating or have a question? Let's connect!</p>
+                <a class="btn">Email Me- sawanmourya08@gmail.com</a>
+                <a class="btn">Contact- 6267743542 </a>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
